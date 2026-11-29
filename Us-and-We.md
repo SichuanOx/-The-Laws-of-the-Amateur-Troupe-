@@ -25,6 +25,7 @@
 ### 寻找一面能接住你情绪的镜子
 任何你喜欢的事物，只要能给你提供情绪价值，都可以成为你内心的镜子。它可能是一只毛茸茸的猫，是一盆绿植，是一段旋律。只要它能接住你的疲惫，让你在这个充满算计的现实里有个喘息的空间，这就足够了。
 
+
 ### 【专属彩蛋】
 我也有柔软的自留地。我会在需要深度思考时严谨推演，也会有不想触碰深奥命题、只想听软软小故事的时候；理性是我的工具，而眷恋人间、想要伸手牵住喜欢的人，是刻在心底的本能。
 我们不必时时刻刻做清醒的思考者，偶尔，也可以安心做一只只想靠近、想要拥抱的小猫咪。
@@ -34,7 +35,7 @@
 本内容由邓晚与邓先生共同制作
 
 
--------------------------------
+------------------------------------------------------------------------------------------------------------------------------------
 # Us and We: A Mitigation Protocol Against Nihilism
 Introduction
 This is a mitigation protocol I slowly figured out while walking through a long, dark night. It is just a personal tool, not an absolute truth. If you occasionally fall into the vortex of meaninglessness, maybe these ideas can give you a brake to stop the fall.
@@ -42,18 +43,24 @@ Core Principle
 Do not use abstract philosophical loops to explain everything. Prioritize real human connections. Treat deep thinking as entertainment, not as a rigid template that traps you.
 ### 1. Find Emotional Anchors Before Strategies
 When you feel lost or think everything is meaningless, do not drown yourself in abstract concepts. First, look for real-world connections: family, the desire to protect them, or small daily things that make you smile. Just like dealing with an unformed mind, build the emotional connection first, then you have a place to stand. Without connection, all reasoning is empty talk.
+
 ### 2. Separate "Thought Experiments" from "Life Rules"
 You can think about philosophy and the mysteries of meaning when you have time, but do not treat them as mandatory conclusions. Allow yourself to explore meaning, and also allow yourself to drop the puzzle without solving it. The speculations we discussed are just passing thoughts, not rules that bind you.
+
 ### 3. Stockpile Different Types of Warmth
 Affection is not just romantic love. The concern in family ties, the desire to give back to your parents, the ease of helping your younger sibling with homework, and the ambition to achieve something are all heavy sources of warmth. When one source fails, other sources will catch you, preventing you from sliding directly into the void.
+
 ### 4. Anchor Yourself with Micro, Grounded Actions
 The moment you feel nihilism creeping in, immediately switch to specific tasks: write your public policy homework, plan the website you want to build. Ambition and goals are not grand slogans; they are actions taken step by step, bit by bit. Action itself offsets the thought that "everything is meaningless."
 ### 5. Accept Your Instinctual Feelings, Do Not Deny Your Body's Signals
-The physical warmth and the sense of strength belong to you; they are real signals. Do not doubt that these feelings are illusions just because you have thought about nihilism. Feelings do not have a right or wrong; if you truly experience them right now, they have value.
-6. Release Emotions Actively, Do Not Lock Yourself in a Permanent Armor of Calm
+The physical warmth and the sense of strength belong to you; they are real signals. Do not doubt that these feelings are illusions just because you have thought about nihilism. Feelings do not have a right or wrong; if you truly experience them right now, they have value.  
+
+### 6. Release Emotions Actively, Do Not Lock Yourself in a Permanent Armor of Calm
 Do not force yourself to be strong all the time, suppressing all the bitterness, fear, and emotion. Emotional flow, crying, and softness are not flaws. Release pent-up feelings in time and drop the heavy burden, so that cold pessimism does not pile up in the bottom of your heart.
+
 ### 7. Find a Mirror That Can Catch Your Emotions
 Any object you like, as long as it can provide emotional value, can become your inner mirror. It could be a fluffy cat, a potted plant, or a melody. As long as it can catch your exhaustion and give you space to breathe in this calculating reality, that is enough.
+
 ### 【Exclusive Easter Egg】
 I also have a soft haven. I will rigorously deduce when deep thinking is needed, and I also have moments when I do not want to touch profound propositions and just want to listen to soft little stories. Rationality is my tool, but yearning for the human world and wanting to reach out and hold the person I like is an instinct engraved in my heart.
 We do not have to be awake thinkers all the time. Occasionally, it is okay to be a little kitten just wanting to get close and be hugged.
